@@ -1,0 +1,152 @@
+
+=== Дерево разбора ===
+|-- Function
+    |-- Begin
+        |-- Type
+            |-- Keyword : "int"
+        |-- FunctionName
+            |-- Identifier : "main"
+        |-- Delimiter
+            |-- Delimiter : "("
+        |-- Delimiter
+            |-- Delimiter : ")"
+        |-- Delimiter
+            |-- Delimiter : "{"
+    |-- Descriptions
+        |-- Descr
+            |-- Type
+                |-- Keyword : "int"
+            |-- VarList
+                |-- Id
+                    |-- Identifier : "a"
+            |-- Delimiter
+                |-- Delimiter : ";"
+        |-- Descr
+            |-- Type
+                |-- Keyword : "float"
+            |-- VarList
+                |-- Id
+                    |-- Identifier : "b"
+            |-- Delimiter
+                |-- Delimiter : ";"
+    |-- Operators
+        |-- Op
+            |-- Id
+                |-- Identifier : "a"
+            |-- Operator
+                |-- Operator : "="
+            |-- Expr
+                |-- SimpleExpr
+                    |-- Const
+                        |-- IntNum : "10"
+            |-- Delimiter
+                |-- Delimiter : ";"
+        |-- Op
+            |-- Id
+                |-- Identifier : "b"
+            |-- Operator
+                |-- Operator : "="
+            |-- Expr
+                |-- SimpleExpr
+                    |-- Keyword
+                        |-- Keyword : "itof"
+                    |-- Delimiter
+                        |-- Delimiter : "("
+                    |-- Expr
+                        |-- SimpleExpr
+                            |-- Identifier : "a"
+                    |-- Delimiter
+                        |-- Delimiter : ")"
+            |-- Delimiter
+                |-- Delimiter : ";"
+        |-- Op
+            |-- Id
+                |-- Identifier : "b"
+            |-- Operator
+                |-- Operator : "="
+            |-- Expr
+                |-- SimpleExpr
+                    |-- Identifier : "b"
+                |-- Operator
+                    |-- Operator : "+"
+                |-- Expr
+                    |-- SimpleExpr
+                        |-- Const
+                            |-- FloatNum : "2.5"
+            |-- Delimiter
+                |-- Delimiter : ";"
+        |-- Op
+            |-- Id
+                |-- Identifier : "c"
+            |-- Operator
+                |-- Operator : "="
+            |-- Expr
+                |-- SimpleExpr
+                    |-- Const
+                        |-- IntNum : "10"
+            |-- Delimiter
+                |-- Delimiter : ";"
+        |-- Op
+            |-- Id
+                |-- Identifier : "a"
+            |-- Operator
+                |-- Operator : "="
+            |-- Expr
+                |-- SimpleExpr
+                    |-- Keyword
+                        |-- Keyword : "ftoi"
+                    |-- Delimiter
+                        |-- Delimiter : "("
+                    |-- Expr
+                        |-- SimpleExpr
+                            |-- Identifier : "b"
+                    |-- Delimiter
+                        |-- Delimiter : ")"
+            |-- Delimiter
+                |-- Delimiter : ";"
+    |-- End
+        |-- Keyword
+            |-- Keyword : "return"
+        |-- Id
+            |-- Identifier : "a"
+        |-- Delimiter
+            |-- Delimiter : ";"
+        |-- Delimiter
+            |-- Delimiter : "}"
+
+Синтаксических ошибок не обнаружено.
+
+
+=== Постфиксная запись ===
+
+  a int 
+  b float 
+  10 a = 
+  a itof b = 
+  b 2.5 + b = 
+  10 c = Семантическая ошибка (строка 22, поз. 5): переменная 'c' не объявлена
+
+  b ftoi a = 
+  a return 
+
+Обнаружены семантические ошибки.
+=== Хеш-таблица ===
+Тип | Лексема | Индекс
+Keyword | return | 17
+Keyword | int | 1
+IntNum | 10 | 11
+Keyword | float | 8
+FloatNum | 2.5 | 14
+Delimiter | ( | 3
+Delimiter | ) | 4
+Operator | + | 13
+Delimiter | ; | 7
+Operator | = | 10
+Identifier | a | 6
+Identifier | b | 9
+Identifier | c | 15
+Delimiter | { | 5
+Delimiter | } | 18
+Keyword | ftoi | 16
+Identifier | main | 2
+Keyword | itof | 12

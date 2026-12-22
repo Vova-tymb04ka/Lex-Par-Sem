@@ -1,0 +1,25 @@
+/* int main(){
+    int a;
+    float b;
+    int a;          // Повторное объявление
+    a = 5;
+    b = a;          // Несовместимость типов (float и int)
+    a = itof(5);    // itof возвращает float, а переменная int
+    b = itof(b);    // itof ждет int, а на входе float
+    b = ftoi(3.14); // ftoi возвращает int, а переменная float
+    a = ftoi(b);    // тут всё верно
+    c = 1;          // Переменная c не объявлена
+    a = b + 1;      // Сложение float и int (неявное преобразование)
+    return b;       // return float, а функция int
+} */
+
+ int main(){
+    int a;
+    float b;
+    a = 10;
+    b = itof(a);
+    b = b + 2.5;
+    c=10;
+    a = ftoi(b);
+    return a;
+}  
